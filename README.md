@@ -1,6 +1,6 @@
 # Poker-sim
 
-A simple command-line Texas Hold'em showdown simulator written in Python. It
+A Texas Hold'em showdown simulator written in Python. It
 deals two hole cards to each player, reveals a five-card community board, ranks
 each player's best five-card hand, and announces the winner (including ties).
 The Python command-line version does not simulate betting. A standalone browser
